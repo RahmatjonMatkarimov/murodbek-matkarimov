@@ -43,7 +43,7 @@ const socialLinks = [
         <div
           class="absolute -inset-1 bg-gradient-premium rounded-full blur opacity-50 group-hover:opacity-100 transition duration-1000 group-hover:duration-200">
         </div>
-        <img src="/avatar.png" alt="SMM Expert"
+        <img src="/avatar.png" alt="Matkarimov Murodbek - Professional SMM Mutaxassisi"
           class="relative w-32 h-32 md:w-40 md:h-40 rounded-full border-2 border-white/20 object-cover" />
         <div
           class="absolute bottom-2 right-2 bg-green-500 w-5 h-5 rounded-full border-4 border-slate-900 animate-pulse">
